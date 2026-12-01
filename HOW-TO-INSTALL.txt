@@ -1,0 +1,43 @@
+Den Editor+ for Animal Jam Classic (by 100ugg)
+==============================================
+
+A better den editor for the official AJ Classic app (Windows).
+
+Install
+-------
+1. Install the official AJ Classic app first: https://classic.animaljam.com
+2. Unzip this folder anywhere.
+3. Double-click "Build Den Editor+.bat".
+4. Start "DEN EDITOR+" from the Desktop or Start menu.
+
+Your official AJ Classic app is never changed. Den Editor+ is a separate copy
+of it with the den editor added.
+
+Update
+------
+Download the new zip and run "Build Den Editor+.bat" again (close Den Editor+
+first). If AJ Classic itself updates, run it again too.
+
+Remove
+------
+Double-click "Remove Den Editor+.bat". It deletes the copy, its saved login
+and its shortcuts.
+
+Controls (in den edit mode)
+---------------------------
+- Arrow keys nudge the selected item(s) 1 pixel, or 10 with + Shift.
+- Multi-select: Shift-click adds or removes an item selection
+- Right-drag or Shift + left-drag for selection box
+- Undo and redo: Ctrl+Z and Ctrl+Y
+- Overlay shows which item is in front where items overlap
+- Non-member filter button on the den-items bar
+- Search box in the recycle menu
+- (T)hotkey lowers or raises the den-items bar
+- Quiet auto-save
+- & MORE QoL!!
+
+Notes
+-----
+- Not made by or linked to WildWorks. Use it at your own risk.
+- It only changes how your own den editor works on your PC. It does not give
+  items, gems or membership.
