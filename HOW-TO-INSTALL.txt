@@ -6,9 +6,14 @@ A better den editor for the official AJ Classic app (Windows).
 Install
 -------
 1. Install the official AJ Classic app first: https://classic.animaljam.com
-2. Unzip this folder anywhere.
-3. Double-click "Build Den Editor+.bat".
-4. Start "DEN EDITOR+" from the Desktop or Start menu.
+2. Right-click the downloaded zip, click Properties, tick Unblock, then click
+   OK. Without this, Windows may block the .bat.
+3. Unzip it anywhere.
+4. Double-click "Build Den Editor+.bat".
+5. Start "DEN EDITOR+" from the Desktop or Start menu.
+
+If Windows blocked the .bat: delete this folder, right-click the zip, click
+Properties, tick Unblock, click OK, then unzip it again.
 
 Your official AJ Classic app is never changed. Den Editor+ is a separate copy
 of it with the den editor added.
