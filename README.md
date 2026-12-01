@@ -51,3 +51,8 @@ zip and run the .bat again. To remove it, run **Remove Den Editor+.bat**.
 - Not made by or linked to WildWorks. Use it at your own risk.
 - It only changes how the den editor works on your own PC. It does not give
   items, gems or membership, and it does not touch the game servers.
+
+## Using the code
+
+You're very welcome to reuse parts of Den Editor+ in your own projects.<br>
+Just credit **100ugg** and link back to this page :)
